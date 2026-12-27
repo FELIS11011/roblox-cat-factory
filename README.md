@@ -2,6 +2,14 @@
 
 A Roblox speed obby: you're a little lavender kitten running through a cursed cat-food factory while **The Big Cat** chases you.
 
+## 🧸 New: v4, the plush version
+The newest version is in [`v4/`](v4). Open `v4/CatFactoryEscape_v4.rbxlx` in Roblox Studio → **Play**. Use the place file, because the plush models are saved inside it.
+- Every room redone as a bright plush toy factory, with plush cats and fish to collect
+- Pick your kitten's style, touch joystick + jump button for iPad and phone
+- Tested in Roblox Studio only, not published on Roblox yet
+
+The first version is still in the main folder, unchanged. The notes below are about that one.
+
 ## ✨ Features
 - Sections: conveyor belts that push you back → kibble crushers → cans over cursed milk → spinning yarn bars → vanishing tiles → final sprint
 - Big Cat AI: chases the closest runner, rushes when far behind, faster in the final sprint, glowing slit eyes + swaying tail
